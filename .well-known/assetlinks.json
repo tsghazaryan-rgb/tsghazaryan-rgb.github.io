@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "am.tsiranorsi.game",
+        "sha256_cert_fingerprints": ["BF:2D:70:FF:BB:F7:76:50:84:3D:1D:28:DF:93:32:41:40:EC:E5:3A:27:E0:D0:E9:3B:CD:17:0A:EA:86:23:75"]
+      }
+    }]
