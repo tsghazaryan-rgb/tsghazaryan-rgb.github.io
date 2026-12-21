@@ -1,8 +1,11 @@
 [{
-      "relation": ["delegate_permission/common.handle_all_urls"],
-      "target": {
-        "namespace": "android_app",
-        "package_name": "am.tsiranorsi.game",
-        "sha256_cert_fingerprints": ["BF:2D:70:FF:BB:F7:76:50:84:3D:1D:28:DF:93:32:41:40:EC:E5:3A:27:E0:D0:E9:3B:CD:17:0A:EA:86:23:75"]
-      }
-    }]
+  "relation": ["delegate_permission/common.handle_all_urls"],
+  "target": {
+    "namespace": "android_app",
+    "package_name": "am.tsiranorsi.game",
+    "sha256_cert_fingerprints": [
+      "BF:2D:70:FF:BB:F7:76:50:84:3D:1D:28:DF:93:32:41:40:EC:E5:3A:27:E0:D0:E9:3B:CD:17:0A:EA:86:23:75",
+      "88:29:DA:36:50:E1:FD:DD:1B:68:F6:99:30:C3:B8:89:30:1A:F2:90:78:54:89:73:B2:C2:10:CF:51:8B:8B:43"
+    ]
+  }
+}]
